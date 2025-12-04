@@ -1,0 +1,857 @@
+/* ============================================
+   グローバルスタイル（基本設定）
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    line-height: 1.8;
+    color: #333;
+    background-color: #fff;
+}
+
+/* コンテナ（最大幅設定） */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* セクション共通スタイル */
+.section {
+    padding: 80px 0;
+}
+
+.section-white {
+    background-color: #fff;
+}
+
+.section-gray {
+    background-color: #f8f9fa;
+}
+
+/* セクションタイトル */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.section-lead {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+    line-height: 1.8;
+}
+
+/* ============================================
+   ヘッダー
+   ============================================ */
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #2c5282;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #2c5282;
+}
+
+.btn-header {
+    background-color: #2c5282;
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-header:hover {
+    background-color: #1a365d;
+}
+
+/* ============================================
+   ヒーローセクション
+   ============================================ */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 120px 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    line-height: 1.3;
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    opacity: 0.95;
+}
+
+/* ボタンスタイル */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.btn-large {
+    padding: 18px 50px;
+    font-size: 1.1rem;
+}
+
+.btn-primary {
+    background-color: #fff;
+    color: #667eea;
+}
+
+.btn-primary:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+/* ヒーロー機能バッジ */
+.hero-features {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-badge {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+}
+
+/* ============================================
+   講座概要セクション
+   ============================================ */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.overview-card {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.overview-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.overview-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #2c5282;
+}
+
+.overview-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* ============================================
+   対象者セクション
+   ============================================ */
+.target-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.target-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid #667eea;
+}
+
+.target-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.target-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #2c5282;
+}
+
+.target-card p {
+    color: #666;
+}
+
+/* 注意書きボックス */
+.notice-box {
+    background-color: #e6f2ff;
+    border-left: 4px solid #2c5282;
+    padding: 20px 30px;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+.notice-box p {
+    margin: 0;
+    color: #2c5282;
+}
+
+/* ============================================
+   学べる内容セクション
+   ============================================ */
+.learning-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.learning-column {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.learning-category {
+    font-size: 1.5rem;
+    color: #667eea;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #667eea;
+}
+
+.learning-list {
+    list-style: none;
+}
+
+.learning-list li {
+    padding: 12px 0;
+    padding-left: 30px;
+    position: relative;
+    color: #444;
+}
+
+.learning-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* ============================================
+   カリキュラム概要セクション
+   ============================================ */
+.curriculum-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.curriculum-item {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.curriculum-week {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    min-width: 100px;
+    text-align: center;
+    height: fit-content;
+}
+
+.curriculum-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: #2c5282;
+}
+
+.curriculum-content ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.curriculum-content ul li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+    color: #555;
+}
+
+.curriculum-content ul li:before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.flow-arrow {
+    text-align: center;
+    font-size: 2rem;
+    color: #667eea;
+    margin: 10px 0;
+}
+
+/* ============================================
+   講師紹介セクション
+   ============================================ */
+.instructor-card {
+    display: flex;
+    gap: 40px;
+    background-color: #fff;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.instructor-image {
+    flex-shrink: 0;
+}
+
+.instructor-avatar {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+}
+
+.instructor-info {
+    flex: 1;
+}
+
+.instructor-name {
+    font-size: 2rem;
+    color: #2c5282;
+    margin-bottom: 10px;
+}
+
+.instructor-title {
+    font-size: 1.1rem;
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.instructor-bio p {
+    margin-bottom: 15px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.instructor-achievements {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.instructor-achievements h4 {
+    color: #2c5282;
+    margin-bottom: 10px;
+}
+
+.instructor-achievements ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.instructor-achievements ul li {
+    padding: 5px 0;
+    padding-left: 25px;
+    position: relative;
+    color: #555;
+}
+
+.instructor-achievements ul li:before {
+    content: "🏆";
+    position: absolute;
+    left: 0;
+}
+
+.instructor-message {
+    background-color: #e6f2ff;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.instructor-message h4 {
+    color: #2c5282;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.instructor-message p {
+    color: #444;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+/* ============================================
+   受講の流れセクション
+   ============================================ */
+.flow-steps {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.flow-step {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.flow-number {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.flow-content h3 {
+    font-size: 1.4rem;
+    color: #2c5282;
+    margin-bottom: 10px;
+}
+
+.flow-content p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* ============================================
+   料金セクション
+   ============================================ */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.pricing-card {
+    background-color: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-premium {
+    border: 3px solid #667eea;
+    transform: scale(1.05);
+}
+
+.pricing-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ff6b6b;
+    color: #fff;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.pricing-badge-premium {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.pricing-title {
+    font-size: 1.8rem;
+    color: #2c5282;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.pricing-price {
+    margin-bottom: 30px;
+}
+
+.price-amount {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.price-note {
+    font-size: 1rem;
+    color: #666;
+}
+
+.pricing-features {
+    list-style: none;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.pricing-features li {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    color: #555;
+}
+
+.pricing-note-bottom {
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.btn-premium {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+}
+
+.btn-premium:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #653a8b 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+.pricing-guarantee {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.pricing-guarantee h4 {
+    color: #856404;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.pricing-guarantee p {
+    color: #856404;
+    line-height: 1.8;
+}
+
+/* ============================================
+   FAQセクション
+   ============================================ */
+.faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid #667eea;
+}
+
+.faq-question {
+    font-size: 1.3rem;
+    color: #2c5282;
+    margin-bottom: 15px;
+}
+
+.faq-answer {
+    color: #555;
+    line-height: 1.8;
+}
+
+/* ============================================
+   CTAセクション（申し込み・問い合わせ）
+   ============================================ */
+.section-cta {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.cta-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.cta-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.95;
+}
+
+.cta-buttons {
+    margin-bottom: 40px;
+}
+
+.btn-cta {
+    background-color: #fff;
+    color: #667eea;
+    font-size: 1.3rem;
+    padding: 20px 60px;
+}
+
+.btn-cta:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cta-features {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.cta-feature {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px 25px;
+    border-radius: 20px;
+}
+
+.cta-contact {
+    font-size: 1.1rem;
+}
+
+.cta-contact a {
+    color: #fff;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* ============================================
+   フッター
+   ============================================ */
+.footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 60px 0 30px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-section h4 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #667eea;
+}
+
+.footer-section p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #667eea;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 30px;
+    text-align: center;
+    color: #999;
+}
+
+/* ============================================
+   レスポンシブデザイン（スマートフォン対応）
+   ============================================ */
+@media (max-width: 768px) {
+    /* ヘッダー */
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* ヒーロー */
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    /* セクションタイトル */
+    .section-title {
+        font-size: 2rem;
+    }
+
+    /* 講師カード */
+    .instructor-card {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .instructor-avatar {
+        width: 150px;
+        height: 150px;
+        font-size: 4rem;
+        margin: 0 auto;
+    }
+
+    /* フローステップ */
+    .flow-step {
+        flex-direction: column;
+    }
+
+    /* カリキュラム */
+    .curriculum-item {
+        flex-direction: column;
+    }
+
+    .curriculum-week {
+        width: 100%;
+    }
+}

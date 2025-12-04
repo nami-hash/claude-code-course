@@ -1,0 +1,69 @@
+############################
+# Maven / Build
+############################
+
+# Maven build directory
+target/
+
+# Maven release / backup files
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+############################
+# Spring Boot / Logs
+############################
+
+# Log files
+*.log
+hs_err_pid*
+replay_pid*
+
+############################
+# IntelliJ IDEA
+############################
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+############################
+# Eclipse
+############################
+
+.project
+.classpath
+.settings/
+.bin/
+
+############################
+# VS Code / Cursor
+############################
+
+.vscode/
+.history/
+
+############################
+# OS-specific files
+############################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+############################
+# Others
+############################
+
+# Backup / temp files
+*~
+*.swp
+*.swo

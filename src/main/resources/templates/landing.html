@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claude Code マスター講座 | AIと共に未来のコーディングを学ぶ</title>
+    <meta name="description" content="Claude Codeを使いこなし、開発効率を劇的に向上させる実践講座。初心者から経験者まで、AIとの共同開発スキルを習得できます。">
+    <!-- CSSファイルの読み込み -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">Claude Code マスター講座</div>
+            <nav class="nav">
+                <a href="#overview">講座概要</a>
+                <a href="#target">対象者</a>
+                <a href="#curriculum">カリキュラム</a>
+                <a href="#pricing">料金</a>
+                <a href="#cta" class="btn-header">今すぐ申し込む</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    AIと共に進化する、<br>
+                    次世代の開発スタイルを手に入れる
+                </h1>
+                <p class="hero-subtitle">
+                    Claude Codeを活用して開発効率を10倍に。<br>
+                    プロの講師が実践的なスキルを徹底指導します。
+                </p>
+                <div class="hero-buttons">
+                    <a href="#cta" class="btn btn-primary btn-large">無料相談・申し込みはこちら</a>
+                    <a href="#overview" class="btn btn-secondary btn-large">詳細を見る</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-badge">✓ 完全オンライン</div>
+                    <div class="feature-badge">✓ 実践中心のカリキュラム</div>
+                    <div class="feature-badge">✓ 無期限サポート</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 講座概要セクション -->
+    <section id="overview" class="section section-white">
+        <div class="container">
+            <h2 class="section-title">講座概要</h2>
+            <p class="section-lead">
+                この講座では、Anthropic社が開発した最新のAIコーディングツール「Claude Code」を<br>
+                実務で活用できるレベルまで習得していただきます。
+            </p>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>実践重視のカリキュラム</h3>
+                    <p>座学だけでなく、実際のプロジェクトを通じてClaude Codeの使い方を体得します。即戦力となるスキルが身につきます。</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">👨‍🏫</div>
+                    <h3>経験豊富な講師陣</h3>
+                    <p>現役エンジニアとして活躍し、AIツールを実務で使いこなしている講師が、実践的なノウハウを惜しみなく伝授します。</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">💬</div>
+                    <h3>充実したサポート体制</h3>
+                    <p>受講中はもちろん、受講後も無期限でサポート。わからないことがあればいつでも質問できる環境を提供します。</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>最新バージョンに対応</h3>
+                    <p>Claude Codeの最新機能やベストプラクティスを常にアップデート。時代に取り残されないスキルを習得できます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 対象者セクション -->
+    <section id="target" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">こんな方におすすめ</h2>
+            <p class="section-lead">
+                初心者から経験者まで、AIとの共同開発に興味のあるすべてのエンジニアが対象です
+            </p>
+            <div class="target-grid">
+                <div class="target-card">
+                    <div class="target-icon">👨‍💻</div>
+                    <h3>現役エンジニア</h3>
+                    <p>開発効率を向上させたい、最新のAIツールを業務で活用したいと考えているエンジニア</p>
+                </div>
+                <div class="target-card">
+                    <div class="target-icon">🌱</div>
+                    <h3>プログラミング学習者</h3>
+                    <p>AIの力を借りて効率的に学習を進めたい、実践的なスキルを身につけたい方</p>
+                </div>
+                <div class="target-card">
+                    <div class="target-icon">🏢</div>
+                    <h3>企業の開発チーム</h3>
+                    <p>チーム全体の生産性を向上させたい、最新技術を導入したい企業様</p>
+                </div>
+                <div class="target-card">
+                    <div class="target-icon">🔄</div>
+                    <h3>キャリアチェンジ希望者</h3>
+                    <p>エンジニアとして新しいスキルを身につけ、市場価値を高めたい方</p>
+                </div>
+            </div>
+            <div class="notice-box">
+                <p><strong>前提知識：</strong> 基本的なプログラミング経験があれば問題ありません。<br>
+                特定の言語に縛られない内容なので、どんな開発経験の方でも学んでいただけます。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学べる内容セクション -->
+    <section id="learning" class="section section-white">
+        <div class="container">
+            <h2 class="section-title">学べる内容</h2>
+            <p class="section-lead">
+                Claude Codeの基本から応用まで、実践的なスキルを段階的に習得
+            </p>
+            <div class="learning-content">
+                <div class="learning-column">
+                    <h3 class="learning-category">基礎スキル</h3>
+                    <ul class="learning-list">
+                        <li>Claude Codeの基本操作と環境構築</li>
+                        <li>効果的なプロンプトの書き方とコツ</li>
+                        <li>コード生成・編集・リファクタリングの基本</li>
+                        <li>エラー解決とデバッグの効率化</li>
+                        <li>ドキュメント生成とコメント自動化</li>
+                    </ul>
+                </div>
+                <div class="learning-column">
+                    <h3 class="learning-category">実践スキル</h3>
+                    <ul class="learning-list">
+                        <li>実プロジェクトでの活用パターン</li>
+                        <li>既存コードベースの理解と改善</li>
+                        <li>テストコード作成の自動化</li>
+                        <li>API設計とドキュメント作成</li>
+                        <li>レガシーコードのモダナイゼーション</li>
+                    </ul>
+                </div>
+                <div class="learning-column">
+                    <h3 class="learning-category">応用スキル</h3>
+                    <ul class="learning-list">
+                        <li>大規模プロジェクトでの効率的な活用法</li>
+                        <li>チーム開発でのベストプラクティス</li>
+                        <li>カスタムツールとワークフローの構築</li>
+                        <li>セキュリティを考慮した開発</li>
+                        <li>パフォーマンス最適化のテクニック</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- カリキュラム概要セクション -->
+    <section id="curriculum" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">カリキュラム概要</h2>
+            <p class="section-lead">
+                8週間で基礎から実践まで、段階的に学べる充実のプログラム
+            </p>
+            <div class="curriculum-timeline">
+                <div class="curriculum-item">
+                    <div class="curriculum-week">Week 1-2</div>
+                    <div class="curriculum-content">
+                        <h3>基礎編：Claude Code入門</h3>
+                        <ul>
+                            <li>Claude Codeとは何か？AIコーディングの可能性</li>
+                            <li>環境構築と初期設定</li>
+                            <li>基本的な操作方法とインターフェースの理解</li>
+                            <li>簡単なコード生成と編集の実践</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="curriculum-item">
+                    <div class="curriculum-week">Week 3-4</div>
+                    <div class="curriculum-content">
+                        <h3>実践編：効率的な開発フロー</h3>
+                        <ul>
+                            <li>プロンプトエンジニアリングの実践</li>
+                            <li>既存コードの読解と改善</li>
+                            <li>テスト駆動開発(TDD)とClaude Code</li>
+                            <li>リファクタリングとコード品質向上</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="curriculum-item">
+                    <div class="curriculum-week">Week 5-6</div>
+                    <div class="curriculum-content">
+                        <h3>応用編：実プロジェクトでの活用</h3>
+                        <ul>
+                            <li>Webアプリケーション開発実践</li>
+                            <li>APIの設計と実装</li>
+                            <li>データベース設計とマイグレーション</li>
+                            <li>セキュリティベストプラクティス</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="curriculum-item">
+                    <div class="curriculum-week">Week 7-8</div>
+                    <div class="curriculum-content">
+                        <h3>総合演習：実践プロジェクト</h3>
+                        <ul>
+                            <li>最終プロジェクト：実践的なアプリケーション開発</li>
+                            <li>チーム開発シミュレーション</li>
+                            <li>コードレビューとフィードバック</li>
+                            <li>デプロイと運用の基礎</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 講師紹介セクション -->
+    <section id="instructor" class="section section-white">
+        <div class="container">
+            <h2 class="section-title">講師紹介</h2>
+            <div class="instructor-card">
+                <div class="instructor-image">
+                    <div class="instructor-avatar">👨‍💻</div>
+                </div>
+                <div class="instructor-info">
+                    <h3 class="instructor-name">山田 太郎（やまだ たろう）</h3>
+                    <p class="instructor-title">主任講師 / シニアソフトウェアエンジニア</p>
+                    <div class="instructor-bio">
+                        <p>
+                            大手IT企業で10年以上のソフトウェア開発経験を持つ現役エンジニア。
+                            フルスタック開発からクラウドアーキテクチャまで幅広い領域に精通。
+                        </p>
+                        <p>
+                            Claude CodeをはじめとするAIツールをいち早く業務に導入し、
+                            開発効率を大幅に向上させた実績を持つ。現在は後進の育成にも力を入れ、
+                            多くのエンジニアにAIとの共同開発の魅力を伝えている。
+                        </p>
+                        <div class="instructor-achievements">
+                            <h4>実績・資格</h4>
+                            <ul>
+                                <li>AWS認定ソリューションアーキテクト - プロフェッショナル</li>
+                                <li>複数の大規模プロジェクトでテックリード経験</li>
+                                <li>技術カンファレンス登壇多数</li>
+                                <li>技術ブログ月間10万PV達成</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="instructor-message">
+                <h4>講師からのメッセージ</h4>
+                <p>
+                    「AIとの共同開発は、エンジニアの仕事を奪うものではなく、
+                    私たちの創造性を最大限に発揮させてくれる強力なパートナーです。
+                    この講座を通じて、皆さんがAIを使いこなし、
+                    より高度で創造的な開発に集中できるようになることを願っています。
+                    一緒に次世代の開発スタイルを学んでいきましょう！」
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 受講の流れセクション -->
+    <section id="flow" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">受講の流れ</h2>
+            <p class="section-lead">
+                お申し込みから受講開始まで、スムーズにサポートいたします
+            </p>
+            <div class="flow-steps">
+                <div class="flow-step">
+                    <div class="flow-number">1</div>
+                    <div class="flow-content">
+                        <h3>無料相談・お申し込み</h3>
+                        <p>まずは下部のフォームから無料相談またはお申し込みください。24時間以内にご連絡いたします。疑問点や不安な点があれば、何でもお気軽にご相談ください。</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <div class="flow-number">2</div>
+                    <div class="flow-content">
+                        <h3>オンライン面談</h3>
+                        <p>Zoom等でオンライン面談を実施。あなたの現在のスキルや目標をヒアリングし、最適な学習プランをご提案します。講座内容の詳細説明も行います。</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <div class="flow-number">3</div>
+                    <div class="flow-content">
+                        <h3>受講料のお支払い</h3>
+                        <p>銀行振込またはクレジットカードでのお支払いが可能です。分割払いにも対応していますので、無理なく受講を開始できます。</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <div class="flow-number">4</div>
+                    <div class="flow-content">
+                        <h3>教材・環境のセットアップ</h3>
+                        <p>受講に必要な教材へのアクセス権限と、学習環境のセットアップ方法をご案内します。わからない点があればサポートチームが丁寧にサポートします。</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <div class="flow-number">5</div>
+                    <div class="flow-content">
+                        <h3>受講スタート！</h3>
+                        <p>いよいよ講座がスタート！動画教材とライブセッションを組み合わせて学習を進めます。専用のコミュニティで他の受講生や講師と交流しながら成長できます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金セクション -->
+    <section id="pricing" class="section section-white">
+        <div class="container">
+            <h2 class="section-title">料金プラン</h2>
+            <p class="section-lead">
+                明確でわかりやすい料金体系。あなたに合ったプランをお選びください
+            </p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-badge">人気</div>
+                    <h3 class="pricing-title">スタンダードプラン</h3>
+                    <div class="pricing-price">
+                        <span class="price-amount">¥198,000</span>
+                        <span class="price-note">（税込）</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 全8週間のカリキュラム</li>
+                        <li>✓ 動画教材見放題</li>
+                        <li>✓ 週1回のライブセッション</li>
+                        <li>✓ チャットサポート（平日対応）</li>
+                        <li>✓ 課題添削・フィードバック</li>
+                        <li>✓ 修了証の発行</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-primary btn-large">このプランで申し込む</a>
+                    <p class="pricing-note-bottom">3回までの分割払い可能</p>
+                </div>
+                <div class="pricing-card pricing-premium">
+                    <div class="pricing-badge pricing-badge-premium">おすすめ</div>
+                    <h3 class="pricing-title">プレミアムプラン</h3>
+                    <div class="pricing-price">
+                        <span class="price-amount">¥298,000</span>
+                        <span class="price-note">（税込）</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ スタンダードプランの全機能</li>
+                        <li>✓ 週2回のライブセッション</li>
+                        <li>✓ チャットサポート（24時間対応）</li>
+                        <li>✓ 1対1の個別メンタリング（月4回）</li>
+                        <li>✓ キャリア相談・転職サポート</li>
+                        <li>✓ 受講後も無期限の教材アクセス</li>
+                        <li>✓ 限定コミュニティへの参加</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-premium btn-large">このプランで申し込む</a>
+                    <p class="pricing-note-bottom">6回までの分割払い可能</p>
+                </div>
+                <div class="pricing-card">
+                    <h3 class="pricing-title">企業向けプラン</h3>
+                    <div class="pricing-price">
+                        <span class="price-amount">お問い合わせ</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ プレミアムプランの全機能</li>
+                        <li>✓ 複数名での受講割引</li>
+                        <li>✓ 企業専用の研修プログラム</li>
+                        <li>✓ オンサイト研修オプション</li>
+                        <li>✓ カスタマイズ可能なカリキュラム</li>
+                        <li>✓ 導入コンサルティング</li>
+                        <li>✓ 請求書払い対応</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-secondary btn-large">お問い合わせ</a>
+                </div>
+            </div>
+            <div class="pricing-guarantee">
+                <h4>💯 30日間返金保証</h4>
+                <p>
+                    受講開始から30日以内であれば、理由を問わず全額返金いたします。
+                    自信を持って提供するからこその保証です。安心してお申し込みください。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQセクション -->
+    <section id="faq" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">よくある質問（FAQ）</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. プログラミング初心者でも受講できますか？</h3>
+                    <p class="faq-answer">
+                        A. 基本的なプログラミングの知識（変数、条件分岐、ループなど）があれば受講可能です。
+                        特定の言語に縛られない内容なので、どんな言語の経験でも問題ありません。
+                        不安な方は無料相談で現在のスキルレベルをお聞かせください。最適な学習方法をアドバイスいたします。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. 仕事が忙しく、決まった時間に受講できません。大丈夫でしょうか？</h3>
+                    <p class="faq-answer">
+                        A. 全く問題ありません！動画教材は24時間いつでも視聴可能です。
+                        ライブセッションも録画を提供しますので、後から視聴できます。
+                        自分のペースで学習を進められる設計になっていますのでご安心ください。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. Claude Codeのライセンスは自分で用意する必要がありますか？</h3>
+                    <p class="faq-answer">
+                        A. はい、Claude Codeのアカウントはご自身でご用意いただく必要があります。
+                        無料プランでも基本的な機能は学習できますが、講座では有料プラン（Claude Pro）の使用を推奨しています。
+                        セットアップ方法は講座内で詳しく解説いたします。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. 受講後のサポートはありますか？</h3>
+                    <p class="faq-answer">
+                        A. はい！スタンダードプランでは受講後3ヶ月間、プレミアムプランでは無期限でチャットサポートをご利用いただけます。
+                        また、卒業生限定のコミュニティも用意していますので、継続的に学習を続けられる環境を提供しています。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. 支払い方法は何がありますか？分割払いは可能ですか？</h3>
+                    <p class="faq-answer">
+                        A. クレジットカード（一括・分割）、銀行振込（一括のみ）に対応しています。
+                        スタンダードプランは3回まで、プレミアムプランは6回までの分割払いが可能です。
+                        企業向けプランは請求書払いにも対応しています。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. 他のAIツール（GitHub Copilot、Cursorなど）との違いは？</h3>
+                    <p class="faq-answer">
+                        A. Claude Codeは対話型で複雑なタスクに対応でき、コードベース全体の理解に優れています。
+                        講座では他のAIツールとの使い分けや、組み合わせて使う方法についても解説します。
+                        実務で最も効率的な開発フローを身につけられます。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. 修了証は発行されますか？</h3>
+                    <p class="faq-answer">
+                        A. はい、全カリキュラムを完了し、最終プロジェクトを提出いただいた方には修了証を発行いたします。
+                        LinkedInなどのプロフィールに追加していただけるデジタル証明書形式でお渡しします。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Q. 返金保証の条件を教えてください。</h3>
+                    <p class="faq-answer">
+                        A. 受講開始から30日以内であれば、理由を問わず全額返金いたします。
+                        返金をご希望の場合は、サポートメールまでご連絡ください。
+                        5営業日以内に返金処理を行います。私たちの講座に自信があるからこその保証です。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション（申し込み・問い合わせ） -->
+    <section id="cta" class="section section-cta">
+        <div class="container">
+            <h2 class="cta-title">今すぐ始めて、AIと共に進化する<br>エンジニアになりましょう</h2>
+            <p class="cta-subtitle">
+                無料相談では、あなたの目標や現在のスキルをお聞きし、<br>
+                最適な学習プランをご提案します。<br>
+                まずはお気軽にご相談ください。
+            </p>
+            <div class="cta-buttons">
+                <a href="mailto:info@claude-code-course.example.com?subject=Claude Code講座について" class="btn btn-cta btn-large">
+                    📧 無料相談・申し込み
+                </a>
+            </div>
+            <div class="cta-features">
+                <div class="cta-feature">✓ 24時間以内に返信</div>
+                <div class="cta-feature">✓ 強引な勧誘は一切なし</div>
+                <div class="cta-feature">✓ 30日間返金保証</div>
+            </div>
+            <p class="cta-contact">
+                お電話でのお問い合わせ：<a href="tel:0120-123-456">0120-123-456</a>（平日10:00-19:00）
+            </p>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Claude Code マスター講座</h4>
+                    <p>AIと共に進化する次世代の開発スタイルを学ぶ実践講座</p>
+                </div>
+                <div class="footer-section">
+                    <h4>リンク</h4>
+                    <ul>
+                        <li><a href="#overview">講座概要</a></li>
+                        <li><a href="#curriculum">カリキュラム</a></li>
+                        <li><a href="#pricing">料金</a></li>
+                        <li><a href="#faq">よくある質問</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>お問い合わせ</h4>
+                    <p>Email: info@claude-code-course.example.com</p>
+                    <p>Tel: 0120-123-456</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Claude Code マスター講座. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
